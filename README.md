@@ -1,189 +1,71 @@
-# ⛩️🍥 Hey, I'm Angel 🦊🍜
+<p align="center">
+  <a href="https://www.angeldev.online/">
+    <img src="./assets/banner.png" width="100%" alt="AngelDev, analista y desarrollador de software" />
+  </a>
+</p>
 
-<img src="https://i.imgur.com/yMksqSO.png" width="100%" alt="Banner" />
+<p align="center">
+  <a href="https://www.angeldev.online/"><img src="https://img.shields.io/badge/Portafolio-angeldev.online-000000?style=for-the-badge&labelColor=000000" alt="Portafolio" /></a>
+  <a href="https://www.linkedin.com/in/angel-vasquez-pedrozo-221634297"><img src="https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="mailto:tenshidesu12345@gmail.com"><img src="https://img.shields.io/badge/Email-000000?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p>
 
----
-
-# 💻 Backend Developer | Python & Full Stack
-
-Passionate about backend development, scalable architectures, and building real-world business systems.
-
-I mainly work with:
-
-- 🐍 Python
-- ⚡ FastAPI
-- 🌐 Django & Django REST Framework
-- ⚛️ React
-- 🐘 PostgreSQL
-- 🐳 Docker
-- 🔐 JWT Authentication & Role Management
-- 🧩 REST APIs & Business Logic
-
-I enjoy creating systems focused on:
-- Inventory management
-- Financial control
-- E-commerce
-- Role-based systems
-- Scalable backend architectures
+Diseño, desarrollo y despliego aplicaciones web y móviles completas, del análisis al despliegue. Estas son dos de ellas.
 
 ---
 
-# ⭐ Featured Projects
+## Apps
 
-<div align="center">
-
----
-
-## 🚗 Autos Roshemi VIP
-
-<img src="https://i.imgur.com/ShW1nzD.png" width="900" alt="Roshemi VIP Cars Models">
-
-### Car Dealership Management System
-
-A complete management platform developed for a car dealership, focused on:
-
-- Vehicle inventory management
-- Sales tracking
-- Profit calculations
-- Financial reporting
-- Business performance monitoring
-
-The system was designed with real business workflows and financial accuracy in mind.
-
-### Tech Stack
-`FastAPI` `React` `PostgreSQL` `JWT` `SQLAlchemy`
+<table>
+  <tr>
+    <td width="50%" valign="top" align="center">
+      <a href="https://www.angeldev.online/#axz-prestamos">
+        <img src="./assets/axz-prestamos.gif" width="260" alt="AXZ Préstamos en funcionamiento" />
+      </a>
+      <h3>AXZ Préstamos</h3>
+      <p>Gestión de préstamos y cobros: clientes, cuotas, abonos, cobradores en ruta, reportes y cuadre diario.</p>
+      <a href="https://www.angeldev.online/#axz-prestamos"><b>Ver video →</b></a>
+    </td>
+    <td width="50%" valign="top" align="center">
+      <a href="https://www.angeldev.online/#axz-commerce">
+        <img src="./assets/axz-commerce.gif" width="260" alt="AXZ Commerce en funcionamiento" />
+      </a>
+      <h3>AXZ Commerce</h3>
+      <p>Pedidos en línea para restaurantes: menú digital, carrito, pedidos con entrega y panel de ventas.</p>
+      <a href="https://www.angeldev.online/#axz-commerce"><b>Ver video →</b></a>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 📦 Custom Inventory Management System
+## Tecnologías
 
-<img src="https://www.angeldev.online/assets/jhs3-B7Wz-n7V.png" width="900" alt="Inventory System">
-
-<br>
-
-<img src="https://www.angeldev.online/assets/jhs5-BRkVRvMU.png" width="900" alt="Inventory System">
-
-### Business Inventory & Financial Control Platform
-
-A custom inventory management system created for small and medium-sized businesses.
-
-### Features
-
-- Product management
-- Sales and purchase tracking
-- Debt control
-- Returns management
-- Profit calculations
-- Financial reports
-- Real-world accounting logic
-
-Built with scalability and maintainable architecture in mind.
-
-### Tech Stack
-`FastAPI` `React` `PostgreSQL` `SQLAlchemy`
+<p>
+  <img src="https://img.shields.io/badge/Python-000000?style=flat-square&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/FastAPI-000000?style=flat-square&logo=fastapi&logoColor=white" alt="FastAPI" />
+  <img src="https://img.shields.io/badge/Django-000000?style=flat-square&logo=django&logoColor=white" alt="Django" />
+  <img src="https://img.shields.io/badge/React-000000?style=flat-square&logo=react&logoColor=white" alt="React" />
+  <img src="https://img.shields.io/badge/PostgreSQL-000000?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
+  <img src="https://img.shields.io/badge/Docker-000000?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/AWS-000000?style=flat-square&logo=amazonwebservices&logoColor=white" alt="AWS" />
+  <img src="https://img.shields.io/badge/Linux-000000?style=flat-square&logo=linux&logoColor=white" alt="Linux" />
+</p>
 
 ---
 
-## 👕 Product Catalog & Role Management System
+## Otros proyectos
 
-<img src="https://www.angeldev.online/assets/lunalu2-BHI92WSL.png" width="900" alt="Product Catalog System">
-
-<br>
-
-<img src="https://www.angeldev.online/assets/lunalu7-D50iZkEn.png" width="900" alt="Product Catalog System">
-
-<br>
-
-<img src="https://www.angeldev.online/assets/lunalu8-YGb1LIpG.png" width="900" alt="Product Catalog System">
-
-### Employee & Product Administration Platform
-
-A system focused on employee role management and clothing product administration.
-
-### Features
-
-- Role-based access control
-- Product management
-- Multiple colors and sizes support
-- Public catalog synchronization
-- Inventory organization
-- Staff administration
-
-The platform automatically synchronizes internal product management with the public-facing catalog.
-
-### Tech Stack
-`FastAPI` `React` `PostgreSQL` `JWT`
+| Proyecto | Qué hace | Stack |
+| --- | --- | --- |
+| **Autos Roshemi VIP** | Inventario de vehículos, ventas, utilidades y reportes financieros para un concesionario | FastAPI · React · PostgreSQL |
+| **Sistema de inventario** | Productos, compras, ventas, deudas, devoluciones y reportes para pequeños negocios | FastAPI · React · PostgreSQL |
+| **Catálogo y roles** | Administración de productos con colores y tallas, roles de empleados y catálogo público sincronizado | FastAPI · React · PostgreSQL |
+| **Ecco Fullstack** | Ecommerce con autenticación, catálogo, carrito y API REST | Django · React · PostgreSQL |
+| **Keitt Web** | Proyecto de investigación en el SENA (SENNOVA): arquitectura backend, API REST y modelo de datos | Django · PostgreSQL |
 
 ---
 
-## 🛒 Ecco Fullstack
-
-<img src="https://i.imgur.com/WdQc39M.png" width="900" alt="Ecco Fullstack Ecommerce">
-
-### Full Stack E-commerce Platform
-
-An e-commerce platform created to showcase my backend development skills and API architecture.
-
-### Features
-
-- Authentication system
-- Product catalog
-- Shopping cart
-- API architecture
-- Business logic implementation
-- Role management
-
-### Tech Stack
-`Django` `React` `PostgreSQL`
-
----
-
-## 🌐 Keitt Web
-
-<img src="https://i.imgur.com/Qvihf8f.png" width="900" alt="Keitt Web Screenshot 1">
-
-<br>
-
-<img src="https://i.imgur.com/bqY55LA.png" width="900" alt="Keitt Web Screenshot 2">
-
-### Research Project — SENA (SENNOVA)
-
-A research project developed during my internship at SENA (SENNOVA), where I worked as a backend developer.
-
-### Contributions
-
-- Designed the complete backend architecture
-- Developed REST APIs
-- Database modeling
-- Authentication system
-- Business logic implementation
-
-### Tech Stack
-`Django` `PostgreSQL` `REST APIs`
-
----
-
-# 🚀 Currently Learning
-
-- Microservices Architecture
-- WebSockets with FastAPI
-- Real-time systems
-- Advanced backend patterns
-- DevOps & deployment workflows
-
----
-
-# 📫 Contact
-
-- 🌐 Web Site: https://www.angeldev.online/
-- 💼 LinkedIn: www.linkedin.com/in/angel-vasquez-pedrozo-221634297
-- 📧 Email: tenshidesu12345@gmail.com
-
----
-
-<div align="center">
-
-### ⚡ Building scalable backend systems with Python ⚡
-
-</div>
-
+<p align="center">
+  <sub><b>Angel David Vásquez Pedrozo</b> · fundador de AXZ Software Solutions · <a href="https://www.angeldev.online/">angeldev.online</a></sub>
+</p>
